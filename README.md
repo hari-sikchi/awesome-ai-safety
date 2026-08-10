@@ -11,7 +11,8 @@
 
 * **[Websites](#websites)**  
 
-* **[Miscellaneous](#miscellaneous)**  
+* **[Miscellaneous](#miscellaneous)**
+* - [CommonTrustProtocol](https://github.com/FuRongJun-1999/CommonTrustProtocol) - A trust-first AI safety protocol from Chinese research, featuring five-unit checks-and-balances architecture, trust value engine, and conditional space switching. Addresses autonomous replication and AI deception through structural invariants.
 
 * **[Contributing](#contributing)**  
 
