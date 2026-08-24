@@ -459,6 +459,8 @@
 52.  [albumentations - A fast and framework agnostic image augmentation library](https://github.com/albu/albumentations)
 
 ### Tools
+- [DECEPTRIX](https://github.com/narain-karti/DECEPTRIX) - Multi-modal forensic intelligence platform addressing synthetic media risks and model hallucination via Bayesian Log-Odds Fusion.
+
 
 1.  [Netron](https://github.com/lutzroeder/netron) - Visualizer for deep learning and machine learning models
 2.  [Jupyter Notebook](http://jupyter.org) - Web-based notebook environment for interactive computing
